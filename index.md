@@ -34,6 +34,8 @@ such as when registration opens.**
 - **Julius Mildenberger** (LION & aQa, Leiden University)
 - **Anastasiia Skurativska** (LIACS & aQa, Leiden University)
 - **Stefano Polla** (HIMS, IvI & QuSoft, University of Amsterdam)
+- **Jennivine Chen** (LIACS & aQa, Leiden University)
+- **Marien Raat** (LION & aQa, Leiden University)
 - **Jordi Tura** (LION & aQa, Leiden University)
 - **Vedran Dunjko** (LIACS & aQa, Leiden University)
 
