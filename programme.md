@@ -1,6 +1,7 @@
 ---
 layout: default
-title: Programme
+title: QCTiP 2027 Programme
+description: Explore the planned talks, research presentations and poster sessions at QCTiP 2027 in Leiden.
 ---
 
 ![Leiden Hooglandse Kerk](assets/images/cover.png){:.center-image width=100%}

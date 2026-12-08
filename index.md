@@ -1,19 +1,21 @@
 ---
 layout: default
 title: QCTiP 2027 Leiden
+description: Join QCTiP 2027 in Leiden, the Netherlands, on 12–14 April for a conference on quantum computing theory and practice.
 ---
 
 ![Leiden Hooglandse Kerk](assets/images/cover.png){:.center-image width=100%}
 
 
-## Quantum Computing Theory in Practice (QCTiP)
+# Quantum Computing Theory in Practice (QCTiP) 2027
+{:.conference-title}
 
 
 We are witnessing impressive progress in quantum hardware development and ongoing theoretical advancements
 are bringing practical applications of this hardware closer to reality.
 Quantum Computing Theory in Practice (QCTiP) aims to bring together the academic community and industry representatives to foster discussions on how to unlock the full potential of quantum computers.
 
-- **Venue:** Staatsgehoorzaal, Leiden (the Netherlands) 
+- **Venue:** Stadsgehoorzaal Leiden, Breestraat 60, 2311 CS Leiden (the Netherlands)
 - **Dates:** 12-14 April 2027
 - **Focus:** applied aspects of quantum computing theory
 - ~400 participants

@@ -1,6 +1,7 @@
 ---
 layout: default
-title: Call for Submissions
+title: QCTiP 2027 Call for Submissions
+description: Learn about the topics and upcoming call for submissions for the QCTiP 2027 quantum computing conference.
 ---
 
 ![Leiden Hooglandse Kerk](assets/images/cover.png){:.center-image width=100%}

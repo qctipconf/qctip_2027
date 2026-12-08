@@ -1,6 +1,7 @@
 ---
 layout: default
-title: Venue
+title: Venue for QCTiP 2027
+description: Discover the QCTiP 2027 venue in Leiden, the Netherlands, and find travel and visitor information.
 ---
 
 ![Leiden Hooglandse Kerk](assets/images/cover.png){:.center-image}
