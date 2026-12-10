@@ -1,6 +1,7 @@
 ---
 layout: default
-title: Contact
+title: Contact QCTiP 2027
+description: Contact the QCTiP 2027 organisers about conference updates, general enquiries and sponsorship.
 ---
 
 ![Leiden Hooglandse Kerk](assets/images/cover.png){:.center-image width=100%}

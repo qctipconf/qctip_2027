@@ -4,6 +4,9 @@
     <meta charset="UTF-8">
 
 {% seo %}
+    {% if page.url == '/' %}
+    {% include event-schema.html %}
+    {% endif %}
 	<link rel="shortcut icon" type="image/x-icon" href="assets/images/icon.png">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#001158"> <!-- previously #002147 -->
@@ -19,11 +22,11 @@
       <nav class="nav">
         {% assign current = page.url | remove: 'index.html' | remove: '.html' | append: '/' | replace: '//', '/' %}
         <a href="{{ '/' | relative_url }}" {% if current == '/' %}aria-current="page"{% endif %}>About</a>
-        <a href="{{ '/venue' | relative_url }}" {% if current == '/venue/' %}aria-current="page"{% endif %}>Venue</a>
-        <a href="{{ '/registration' | relative_url }}" {% if current == '/registration/' %}aria-current="page"{% endif %}>Registration</a>
-        <a href="{{ '/programme' | relative_url }}" {% if current == '/programme/' %}aria-current="page"{% endif %}>Programme</a>
-        <a href="{{ '/submission' | relative_url }}" {% if current == '/submission/' %}aria-current="page"{% endif %}>Submissions</a>
-        <a href="{{ '/contact' | relative_url }}" {% if current == '/contact/' %}aria-current="page"{% endif %}>Contact</a>
+        <a href="{{ '/venue.html' | relative_url }}" {% if current == '/venue/' %}aria-current="page"{% endif %}>Venue</a>
+        <a href="{{ '/registration.html' | relative_url }}" {% if current == '/registration/' %}aria-current="page"{% endif %}>Registration</a>
+        <a href="{{ '/programme.html' | relative_url }}" {% if current == '/programme/' %}aria-current="page"{% endif %}>Programme</a>
+        <a href="{{ '/submission.html' | relative_url }}" {% if current == '/submission/' %}aria-current="page"{% endif %}>Submissions</a>
+        <a href="{{ '/contact.html' | relative_url }}" {% if current == '/contact/' %}aria-current="page"{% endif %}>Contact</a>
       </nav>
       <script>
         var current = document.querySelector('.nav a[aria-current="page"]');

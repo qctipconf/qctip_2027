@@ -1,6 +1,7 @@
 ---
 layout: default
-title: Registration
+title: Registration for QCTiP 2027
+description: Find registration information for the QCTiP 2027 quantum computing conference in Leiden.
 ---
 
 ![Leiden Hooglandse Kerk](assets/images/cover.png){:.center-image width=100%}

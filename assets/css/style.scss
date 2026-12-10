@@ -229,6 +229,11 @@ body {
   font-size: 1.5rem;
 }
 
+.main-content h1.conference-title {
+  font-size: 1.5rem;
+  border-bottom-width: 2px;
+}
+
 /* Focus states for accessibility */
 .btn:focus,
 .main-content a:focus {
