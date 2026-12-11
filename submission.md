@@ -22,7 +22,7 @@ Topics of interest include, but are not limited to:
 - Theory of near-term quantum computing
 - Verification of quantum software and hardware
 
-**The call for submissions is now open; submit via [the talk submission server](https://hotcrp.science.uva.nl/qctip2027/).**
+**The call for submissions is now open via [the talk submission server](https://hotcrp.science.uva.nl/qctip2027/).**
 
 ## Key Dates
 
@@ -65,4 +65,68 @@ Presenters of accepted contributions are expected to attend in person and should
 ## Poster-only Submissions
 
 Submissions for poster-only contributions will open soon. A brief abstract outlining the work is sufficient.
+
+## Programme Committee
+
+#### Programme Committee Chair
+
+**Petros Wallden** (University of Edinburgh)
+
+#### Programme Committee Members
+
+- **Antonio Anna Mele** (Freie Universität Berlin)
+- **Francesco Anna Mele** (California Institute of Technology)
+- **Leandro Aolita** (Technology Innovation Institute)
+- **János Asbóth** (Budapest University of Technology and Economics)
+- **Jinge Bao** (University of Edinburgh)
+- **Rui Soares Barbosa** (International Iberian Nanotechnology Laboratory)
+- **Panagiotis Barkoutsos** (IonQ)
+- **Lucas Berent** (Iceberg Quantum)
+- **Daniel Bochen Tan** (Harvard University)
+- **Roberto Bondesan** (Imperial College London)
+- **Dan Browne** (University College London)
+- **Libor Caha** (Technical University of Munich)
+- **Ieva Čepaitė** (Phasecraft)
+- **Ulysse Chabaud** (Inria & ENS-PSL)
+- **Nicholas Chancellor** (Newcastle University)
+- **Yanlin Chen** (University of Edinburgh)
+- **Arjan Cornelissen** (University of Cambridge)
+- **Gabriele De Chiara** (Universitat Autònoma de Barcelona)
+- **Abhinav Deshpande** (IBM)
+- **Francisco Escudero Gutiérrez** (Inria)
+- **Paul Fährmann** (Walrus Computing)
+- **Philippe Faist** (Freie Universität Berlin)
+- **Marco Fanizza** (Inria)
+- **Diego García-Martín** (Johannes Kepler University Linz)
+- **Linnea Grans-Samuelsson** (Université de Sherbrooke)
+- **Sander Gribling** (Tilburg University)
+- **Shouzhen (Bailey) Gu** (Yale University)
+- **Jonas Haferkamp** (Ruhr University Bochum)
+- **Andrew Hallam** (University of Edinburgh)
+- **Jonas Helsen** (CWI)
+- **Yaroslav Herasymenko** (Perimeter Institute)
+- **Johannes Knörzer** (ETH Zurich)
+- **Maximilian Kramer** (Freie Universität Berlin)
+- **Oleksandr Kyriienko** (University of Sheffield)
+- **Laura Lewis** (University of California, Berkeley)
+- **Michael Lubasch** (Quantinuum)
+- **Angelo Lucia** (Politecnico di Milano)
+- **Alex Meiburg** (University of Waterloo & Perimeter Institute)
+- **Florian Mintert** (Imperial College London)
+- **Michał Oszmaniec** (Center for Theoretical Physics PAS)
+- **Adrián Pérez-Salinas** (Universidad Politécnica de Madrid)
+- **Lirandë Pira** (National University of Singapore)
+- **Alejandro Pozas-Kerstjens** (QuARC-CSIC)
+- **Sergi Ramos-Calderer** (National University of Singapore)
+- **Yannic Rath** (National Physical Laboratory)
+- **Joschka Roffe** (University of Edinburgh)
+- **Mark Steudtner** (PsiQuantum)
+- **Albert Werner** (University of Copenhagen)
+- **Fabian Wiesner** (Technische Universität Berlin)
+- **Mischa Woods** (Inria & ENS de Lyon)
+- **James Wootton** (Moth Quantum)
+- **Leonardo Zambrano** (ICFO)
+- **Zoltán Zimborás** (University of Helsinki & Algorithmiq)
+- **Sebastian Zur** (IRIF & CNRS)
+- More to be added.
 
