@@ -23,9 +23,9 @@
         {% assign current = page.url | remove: 'index.html' | remove: '.html' | append: '/' | replace: '//', '/' %}
         <a href="{{ '/' | relative_url }}" {% if current == '/' %}aria-current="page"{% endif %}>About</a>
         <a href="{{ '/venue.html' | relative_url }}" {% if current == '/venue/' %}aria-current="page"{% endif %}>Venue</a>
+        <a href="{{ '/submission.html' | relative_url }}" {% if current == '/submission/' %}aria-current="page"{% endif %}>Submissions</a>
         <a href="{{ '/registration.html' | relative_url }}" {% if current == '/registration/' %}aria-current="page"{% endif %}>Registration</a>
         <a href="{{ '/programme.html' | relative_url }}" {% if current == '/programme/' %}aria-current="page"{% endif %}>Programme</a>
-        <a href="{{ '/submission.html' | relative_url }}" {% if current == '/submission/' %}aria-current="page"{% endif %}>Submissions</a>
         <a href="{{ '/contact.html' | relative_url }}" {% if current == '/contact/' %}aria-current="page"{% endif %}>Contact</a>
       </nav>
       <script>
