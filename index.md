@@ -23,9 +23,10 @@ Quantum Computing Theory in Practice (QCTiP) aims to bring together the academic
 - Keynote talks, industry talks, 50+ contributed talks
 - 200+ poster presentations
 
+**The [call for submissions](submission.md) is now open.**
 
-**[Sign Up](https://forms.gle/61MBgfK3JLB5iFWu8) to our mailing list to receive notifications of important events,
-such as when registration opens.**
+[Sign Up](https://forms.gle/61MBgfK3JLB5iFWu8) to our mailing list to receive notifications of important events,
+such as when registration opens.
 
 
 ![Leiden Venue](assets/images/venue-city.jpeg){:.center-image width=100%}
