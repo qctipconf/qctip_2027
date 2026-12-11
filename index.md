@@ -30,6 +30,15 @@ such as when registration opens.**
 
 ![Leiden Venue](assets/images/venue-city.jpeg){:.center-image width=100%}
 
+## Key Dates
+
+- **Submissions Opening:** 11 December 2026 
+- **Talk Registration Deadline:** 8 January 2027
+- **Talk Submission Closing:** 12 January 2027
+- **Poster Submission Closing:** 26 January 2027
+- **Notification of Acceptance:** 9 February 2027
+- **Conference Dates:** 12-14 April 2027
+
 
 ## Local Organisers
 
