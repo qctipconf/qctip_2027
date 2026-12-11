@@ -22,7 +22,7 @@ Topics of interest include, but are not limited to:
 - Theory of near-term quantum computing
 - Verification of quantum software and hardware
 
-**The call for submissions is now open via [the talk submission server](https://hotcrp.science.uva.nl/qctip2027/).**
+**The call for submissions is now open: Submit your talk via [the submission portal](https://hotcrp.science.uva.nl/qctip2027/).**
 
 ## Key Dates
 
@@ -34,7 +34,7 @@ Topics of interest include, but are not limited to:
 
 ## Talk Submissions
 
-All talk contributions must be submitted via [the talk submission server](https://hotcrp.science.uva.nl/qctip2027/). Some information must be completed by the registration deadline, the remainder by the submission deadline.
+All talk contributions must be submitted via [the talk submission portal](https://hotcrp.science.uva.nl/qctip2027/). Some information must be completed by the registration deadline, the remainder by the submission deadline.
 
 #### Talk Registration (by 8 January)
 
