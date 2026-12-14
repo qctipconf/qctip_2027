@@ -11,8 +11,8 @@ description: Learn about the topics and upcoming call for submissions for the QC
 
 QCTiP 2027 invites submissions presenting recent advances in theoretical aspects of quantum computation and information with a strong connection to practice.
 Topics of interest include, but are not limited to:
-- Architectures for quantum computing
 - Applications of quantum computers
+- Architectures for quantum computing
 - Digital and analogue simulation of quantum systems
 - Error mitigation and benchmarking
 - Quantum algorithms
