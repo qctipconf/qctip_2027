@@ -22,7 +22,7 @@ Topics of interest include, but are not limited to:
 - Theory of near-term quantum computing
 - Verification of quantum software and hardware
 
-**The call for submissions is now open: Submit via [the talk submission portal](https://hotcrp.science.uva.nl/qctip2027/) or via [the poster-only submission portal](https://hotcrp.science.uva.nl/qctip2027_posteronly/).**
+**The call for submissions is now open: submit via [the talk submission portal](https://hotcrp.science.uva.nl/qctip2027/) or via [the poster-only submission portal](https://hotcrp.science.uva.nl/qctip2027_posteronly/).**
 
 ## Key Dates
 
@@ -34,7 +34,7 @@ Topics of interest include, but are not limited to:
 
 ## Talk Submissions
 
-All talk contributions must be submitted via [the talk submission portal](https://hotcrp.science.uva.nl/qctip2027/). Some information must be completed by the registration deadline, the remainder by the submission deadline.
+All talk contributions must be submitted via [the talk submission portal](https://hotcrp.science.uva.nl/qctip2027/). Some information must be completed by the registration deadline, and the remainder by the submission deadline.
 
 #### Talk Registration (by 8 January)
 
@@ -64,7 +64,7 @@ Presenters of accepted contributions are expected to attend in person and should
 
 ## Poster-only Submissions
 
-All poster-only contributions must be submitted via the [poster submission portal](https://hotcrp.science.uva.nl/qctip2027_posteronly/). For these, entering the title, the list of authors, topic(s), and a short abstract (approximately 300 words) is sufficient.
+All poster-only contributions must be submitted via the [poster submission portal](https://hotcrp.science.uva.nl/qctip2027_posteronly/). For these, entering the title, the list of authors, topic(s), and a short abstract (approx. 300 words) is sufficient.
 
 Since submissions not accepted as a talk will automatically be considered for a poster presentation, please only use the poster-only portal for work that is **not** being submitted as a talk.
 

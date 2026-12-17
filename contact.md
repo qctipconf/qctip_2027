@@ -8,9 +8,9 @@ description: Contact the QCTiP 2027 organisers about conference updates, general
 
 # Contact Information
 
-### Sign up to Receive Notifications
+### Sign Up to Receive Notifications
 
-You can sign up via the below link to receive notifications of important events, such as when registration opens.
+You can sign up via the link below to receive notifications of important events, such as when registration opens.
 
 [Sign Up](https://forms.gle/61MBgfK3JLB5iFWu8)
 

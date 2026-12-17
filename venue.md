@@ -27,7 +27,7 @@ description: Discover the QCTiP 2027 venue in Leiden, the Netherlands, and find 
 
 ### Conference Dinner
 
-The conference dinner will take place in a historic venue in the city center of Leiden. 
+The conference dinner will take place in a historic venue in the city centre of Leiden. 
 
 <!--![Leiden Venue](assets/images/venue-2.0.jpeg){: style="width:100%;" .center-image}-->
 
@@ -38,7 +38,7 @@ The conference dinner will take place in a historic venue in the city center of 
 
 
 Leiden is a historic university city with over 400 years of academic heritage. It is home to the Kamerlingh Onnes Laboratory, 
-where superconductivity was discovered in 1911. Rich in history, Leiden has something to discover around every corner, hundreds of monuments, world-class museums, picturesque canals, and a charming city center, creating a unique atmosphere where centuries of heritage meet modernity. 
+where superconductivity was discovered in 1911. Rich in history, Leiden has something to discover around every corner, hundreds of monuments, world-class museums, picturesque canals, and a charming city centre, creating a unique atmosphere where centuries of heritage meet modernity. 
 
 The city is very well connected by rail with major Dutch and international destinations and is easily accessible from Amsterdam Airport Schiphol. Most Leiden University buildings and faculties are within walking or cycling distance of the city centre.
 
@@ -53,7 +53,7 @@ The city is very well connected by rail with major Dutch and international desti
 - [Follow the Leiden Wall Formulas](https://muurformules.nl/?ln=en)
 
 
-### Tulip Season in the Leiden region
+### Tulip Season in the Leiden Region
 
 The conference takes place in the middle of the tulip season, which runs from mid-March to mid-May. The bulb fields between Leiden and Haarlem are a short ride from the city and are best explored by bike: rent one in Leiden and follow one of the [flower field cycling routes](https://www.leideninternationalcentre.nl/get-advice/blogs/flower-fields-around-leiden) (28–57 km). Along the way, you can stop at [Keukenhof](https://keukenhof.nl/en/) in Lisse, one of the world's most famous flower gardens, open from 18 March to 9 May 2027 and also reachable by public transport from Leiden.
 
@@ -71,7 +71,7 @@ Leiden has many charming restaurants, most of them small because of their histor
 **International Cuisine**
 - [Het Prentenkabinet](https://www.google.com/maps/search/?api=1&query=Het+Prentenkabinet+Kloksteeg+25+Leiden) – Refined French-inspired cuisine in a historic building with a hidden garden terrace
 - [Bar Lokaal](https://www.google.com/maps/search/?api=1&query=Bar+Lokaal+Hartesteeg+13+Leiden) – Seasonal shared plates with excellent vegetarian dishes, in a lively bistro
-- [Aperitivo](https://www.google.com/maps/search/?api=1&query=Aperitivo+Breestraat+49+Leiden) – Italian pizza, pasta and small bites, with shared-dining menus for groups
+- [Aperitivo](https://www.google.com/maps/search/?api=1&query=Aperitivo+Breestraat+49+Leiden) – Italian pizza, pasta, and small bites, with shared-dining menus for groups
 - [Verboden Toegang](https://www.google.com/maps/search/?api=1&query=Verboden+Toegang+Kaiserstraat+7+Leiden) – Modern European cuisine in a playful setting themed around rules and prohibitions
 - [Paco Ciao](https://www.google.com/maps/search/?api=1&query=Paco+Ciao+Stationsweg+25+Leiden) – Eclectic fusion dishes and cocktails in a bohemian setting near Leiden Centraal
 
@@ -89,7 +89,7 @@ Leiden has many charming restaurants, most of them small because of their histor
 
 **By Train:**
 - Direct trains from Amsterdam, Rotterdam, Utrecht, and other major Dutch cities, which offer direct connections to London, Paris, Brussels, Munich, or Berlin.
-- Use [NS app](https://www.ns.nl/en/travel/ns-app) for up-to-date travel information
+- Use the [NS app](https://www.ns.nl/en/travel/ns-app) for up-to-date travel information
 
 **By Car:**
 - Parking is very limited in the city centre

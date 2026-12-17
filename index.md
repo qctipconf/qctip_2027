@@ -16,7 +16,7 @@ are bringing practical applications of this hardware closer to reality.
 Quantum Computing Theory in Practice (QCTiP) aims to bring together the academic community and industry representatives to foster discussions on how to unlock the full potential of quantum computers.
 
 - **Venue:** Stadsgehoorzaal Leiden, Breestraat 60, 2311 CS Leiden (the Netherlands)
-- **Dates:** 12-14 April 2027
+- **Dates:** 12–14 April 2027
 - **Focus:** applied aspects of quantum computing theory
 - ~400 participants
 - Brings together researchers, practitioners, and industry leaders
@@ -25,7 +25,7 @@ Quantum Computing Theory in Practice (QCTiP) aims to bring together the academic
 
 **The [call for submissions](submission.md) is now open.**
 
-[Sign Up](https://forms.gle/61MBgfK3JLB5iFWu8) to our mailing list to receive notifications of important events,
+[Sign up](https://forms.gle/61MBgfK3JLB5iFWu8) to our mailing list to receive notifications of important events,
 such as when registration opens.
 
 
@@ -38,7 +38,7 @@ such as when registration opens.
 - **Talk Submission Closing:** 12 January 2027
 - **Poster Submission Closing:** 26 January 2027
 - **Notification of Acceptance:** 9 February 2027
-- **Conference Dates:** 12-14 April 2027
+- **Conference Dates:** 12–14 April 2027
 
 
 ## Local Organisers
